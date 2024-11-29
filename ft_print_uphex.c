@@ -1,0 +1,33 @@
+#include "ft_printf.h"
+
+static void	imp_str(char *str, int len)
+{
+	int	i;
+
+	i = 0;
+	while (i < len)
+	{
+		write(1, &str[len - i - 1], 1);
+		i++;
+	}
+}
+
+int	ft_print_uphex(int nb)
+{
+	char	str[16];
+	int		i;
+	int		len;
+	char	*base;
+
+	base = "0123456789ABCDEF";
+	i = 0;
+	while (nb >= 16)
+	{
+		str[i++] = base[nb % 16];
+		nb = nb / 16;
+	}
+	str[i] = base[nb];
+	len = i + 1;
+	imp_str(str, len);
+	return (len);
+}
