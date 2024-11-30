@@ -1,7 +1,18 @@
-#include "ft_printf.h"
-#include <stdio.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_parsing_printf.c                                :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/11/30 15:15:26 by jlaine-b          #+#    #+#             */
+/*   Updated: 2024/11/30 15:15:31 by jlaine-b         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
-int	ft_parsing_printf(char	*s)
+#include "ft_printf.h"
+
+int	ft_parsing_printf(const char *s)
 {
 	int	i;
 

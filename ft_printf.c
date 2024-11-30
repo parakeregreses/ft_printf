@@ -1,7 +1,18 @@
-#include "ft_printf.h"
-#include <stdio.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/11/30 15:19:01 by jlaine-b          #+#    #+#             */
+/*   Updated: 2024/11/30 15:19:04 by jlaine-b         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
-int	ft_print(char *s, va_list list)
+#include "ft_printf.h"
+
+static int	ft_print(const char *s, va_list list)
 {
 	int	i;
 	int	sum;
@@ -29,7 +40,7 @@ int	ft_print(char *s, va_list list)
 	return (sum);
 }
 
-int	ft_printf(char *s, ...)
+int	ft_printf(const char *s, ...)
 {
 	int		sum;
 	va_list	list;

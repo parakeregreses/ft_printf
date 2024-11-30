@@ -1,10 +1,22 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/11/30 15:20:49 by jlaine-b          #+#    #+#             */
+/*   Updated: 2024/11/30 15:20:51 by jlaine-b         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #ifndef FT_PRINTF_H
 # define FT_PRINTF_H
 # include <unistd.h>
 # include <stdarg.h>
 
-int	ft_printf(char *, ...);
-int	ft_parsing_printf(char	*s);
+int	ft_printf(const char *s, ...);
+int	ft_parsing_printf(const char *s);
 int	ft_charinstr(char *s, char c);
 int	ft_chose(char s, va_list list);
 int	ft_print_char(char c);

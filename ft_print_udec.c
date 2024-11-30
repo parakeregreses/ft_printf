@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_print_udec.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/11/30 15:21:07 by jlaine-b          #+#    #+#             */
+/*   Updated: 2024/11/30 15:21:16 by jlaine-b         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
 static void	imp_str(char *str, int len)
@@ -29,18 +41,3 @@ int	ft_print_udec(unsigned int nb)
 	imp_str(str, len);
 	return (len);
 }
-
-// #include <stdio.h>
-
-// int	main(void)
-// {
-// 	unsigned int	u;
-// 	int	i;
-// 	int	j;
-
-// 	u = 12345;
-// 	i = printf("%u", u);
-// 	printf("\n");
-// 	j = ft_print_udec(u);
-// 	printf("\n i = %d, j = %d", i, j);
-// }
