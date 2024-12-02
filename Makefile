@@ -20,10 +20,10 @@ NAME = libftprintf.a
 
 all : $(NAME)
 
-.c.o: 
+.c.o: $(INCLUDE)
 	$(COMP) -c $< -o $(<:.c=.o)
 
-$(NAME) : $(OBJS) 
+$(NAME) : $(OBJS) $(INCLUDE)
 	ar rcs $(NAME) $(OBJS)
 
 clean : 
