@@ -24,7 +24,7 @@ int	ft_print_str(char *str);
 int	ft_print_ptr(void *ptr);
 int	ft_print_int(int nb);
 int	ft_print_udec(unsigned int nb);
-int	ft_print_lowhex(int nb);
-int	ft_print_uphex(int nb);
+int	ft_print_lowhex(unsigned int nb);
+int	ft_print_uphex(unsigned int nb);
 
 #endif

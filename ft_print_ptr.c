@@ -24,7 +24,7 @@ static void	imp_str(char *str, int len)
 	}
 }
 
-static int	ft_putnbr16(long int nb)
+static int	ft_putnbr16(unsigned long int nb)
 {
 	char	str[16];
 	int		i;
@@ -51,7 +51,12 @@ int	ft_print_ptr(void *ptr)
 	long int	nbr;
 	int			i;
 
-	nbr = (long int) ptr;
+	if (ptr == NULL)
+	{
+		write(1, "(nil)", 5);
+		return (5);
+	}
+	nbr = (unsigned long int) ptr;
 	i = ft_putnbr16(nbr);
 	return (i);
 }

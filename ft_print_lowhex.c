@@ -24,7 +24,7 @@ static void	imp_str(char *str, int len)
 	}
 }
 
-int	ft_print_lowhex(int nb)
+int	ft_print_lowhex(unsigned int nb)
 {
 	char	str[16];
 	int		i;
