@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: jlaineb <jlaineb@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/30 15:19:01 by jlaine-b          #+#    #+#             */
-/*   Updated: 2024/11/30 15:19:04 by jlaine-b         ###   ########.fr       */
+/*   Updated: 2025/01/16 23:43:42 by jlaineb          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ static int	ft_print(const char *s, va_list list)
 	{
 		if (s[i] == '%')
 		{
-			size = ft_chose(s[i + 1], list);
+			size = ft_chose_printf(s[i + 1], list);
 			if (size == -1)
 				return (-1);
 			sum = sum + size;

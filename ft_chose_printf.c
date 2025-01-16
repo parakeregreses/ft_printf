@@ -1,18 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_chose.c                                         :+:      :+:    :+:   */
+/*   ft_chose_printf.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: jlaineb <jlaineb@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/30 15:14:58 by jlaine-b          #+#    #+#             */
-/*   Updated: 2024/11/30 15:15:08 by jlaine-b         ###   ########.fr       */
+/*   Updated: 2025/01/16 23:44:00 by jlaineb          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	ft_chose(char s, va_list liste)
+int	ft_chose_printf(char s, va_list liste)
 {
 	if (s == 'c')
 		return (ft_print_char(va_arg(liste, int)));

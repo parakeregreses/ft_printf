@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jlaine-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: jlaineb <jlaineb@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/30 15:20:49 by jlaine-b          #+#    #+#             */
-/*   Updated: 2024/11/30 15:20:51 by jlaine-b         ###   ########.fr       */
+/*   Updated: 2025/01/16 23:43:47 by jlaineb          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 int	ft_printf(const char *s, ...);
 int	ft_parsing_printf(const char *s);
 int	ft_charinstr(char *s, char c);
-int	ft_chose(char s, va_list list);
+int	ft_chose_printf(char s, va_list list);
 int	ft_print_char(char c);
 int	ft_print_str(char *str);
 int	ft_print_ptr(void *ptr);
